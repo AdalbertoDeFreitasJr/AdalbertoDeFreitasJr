@@ -12,7 +12,7 @@ Tenho experiência na evolução de soluções que integram aplicações
 desktop, sistemas web, aplicativos e APIs, conectando necessidades de
 negócio a soluções técnicas.
 
-### 💡 Áreas de interesse profissional
+### 🎯 Áreas de interesse profissional
 
 - [X]   Arquitetura de Software / Software Architect
 - [X]  Product Manager (PM) e Product Owner (PO)
@@ -23,104 +23,116 @@ negócio a soluções técnicas.
 
 ## 🇧🇷 Sobre mim
 
-Atuei na arquitetura e evolução de um ERP voltado à gestão de diferentes 
-áreas de uma operadora de planos de saúde, abrangendo os processos Comercial, 
-Financeiro, Faturamento, Contábil e regulatórios, incluindo demandas fiscais e da ANS, entre outros.
+Atuação na arquitetura, evolução e modernização de um ecossistema de soluções ERP voltado à gestão de operadoras de planos de saúde, abrangendo processos das áreas Comercial, Financeira, Faturamento, Contábil e Regulatória, incluindo demandas fiscais e integrações com sistemas e entidades do setor, como a Agência Nacional de Saúde Suplementar (ANS).
 
-O ecossistema tecnológico era composto por módulos desktop desenvolvidos em Delphi, 
-sistemas web e integrações por meio de APIs. 
-Nesse cenário, participei de iniciativas relacionadas à arquitetura de soluções, 
-integração com instituições financeiras, desenvolvimento de portais e funcionalidades digitais, 
-estruturação de processos e elaboração de documentação técnica.
+O ecossistema tecnológico era composto por aplicações desktop desenvolvidas em Delphi, sistemas web e serviços integrados por meio de APIs, envolvendo diferentes tecnologias, plataformas e necessidades operacionais. Nesse contexto, atuei na definição e evolução de arquiteturas de soluções, desenho técnico de sistemas, integração entre aplicações, desenvolvimento de funcionalidades digitais, modernização de componentes existentes e estruturação de padrões e processos de desenvolvimento.
 
-Paralelamente à atuação técnica, desenvolvi experiência e interesse em atividades 
-relacionadas à gestão de produtos e projetos, participando do entendimento das necessidades do negócio, 
-levantamento e análise de requisitos, definição de soluções e priorização de demandas.
+Minha atuação envolvia a análise de necessidades técnicas e de negócio, levantamento e detalhamento de requisitos, avaliação de alternativas tecnológicas, definição de soluções e acompanhamento de sua implementação. Também participei da organização e evolução de produtos e projetos, contribuindo para a priorização de demandas, alinhamento entre áreas envolvidas e direcionamento das iniciativas de tecnologia.
 
-Essa atuação multidisciplinar me proporcionou uma visão integrada entre tecnologia e negócio, 
-permitindo conectar aspectos técnicos e estratégicos e contribuir 
-para a transformação das necessidades dos usuários e dos o
-bjetivos organizacionais em soluções viáveis, estruturadas e alinhadas aos resultados esperados.
+Na liderança técnica, fui responsável por orientar equipes de desenvolvimento, apoiar decisões arquiteturais, distribuir e priorizar atividades, acompanhar entregas e promover o alinhamento entre profissionais técnicos, gestores e áreas de negócio, buscando garantir a qualidade, a viabilidade e a aderência das soluções aos objetivos organizacionais.
 
+Essa experiência proporcionou uma visão abrangente do ciclo de evolução de produtos e sistemas, conectando arquitetura de software, engenharia de sistemas, processos de negócio e gestão de projetos.
 
-### Experiência profissional
+### Principais responsabilidades e áreas de atuação
 
-**Canopy Solus Computação**\
-**Arquiteto de Software Sênior** · 04/2020 - 11/2026
+**🏗️ Arquitetura de Soluções e Engenharia de Software**
+- [X] Definição, desenho e evolução da arquitetura de sistemas e soluções corporativas.
+- [X] Análise de viabilidade técnica e avaliação de alternativas arquiteturais.
+- [X] Estruturação de integrações entre aplicações, serviços e plataformas externas por meio de APIs, Webhooks e comunicação assíncrona.
+- [X] Evolução e modernização de sistemas legados e aplicações existentes.
+- [X] Definição de padrões técnicos, boas práticas de desenvolvimento e direcionamentos arquiteturais.
+- [X] Apoio à modelagem de dados, análise de consultas SQL e otimização de estruturas de banco de dados.
+- [X] Elaboração e manutenção de documentação técnica e arquitetural.
 
-Principais frentes de atuação: 
+**📊 Gestão de Produtos, Projetos e Requisitos**
+- [X] Entendimento de necessidades e problemas das áreas de negócio e usuários.
+- [X] Levantamento, análise e detalhamento de requisitos funcionais e não funcionais.
+- [X] Transformação de necessidades de negócio em propostas e soluções tecnológicas.
+- [X] Participação na definição de escopo, avaliação de prioridades e planejamento de iniciativas.
+- [X] Acompanhamento da evolução de produtos, projetos e funcionalidades.
+- [X] Alinhamento entre áreas técnicas, gestores, usuários e demais stakeholders.
 
-- Definição e evolução de arquitetura de
-sistemas. 
-- Análise técnica e desenho de soluções. 
-- Integração entre aplicações e serviços por APIs. 
-- Modernização e evolução de sistemas existentes. 
-- Definição de padrões técnicos e apoio às decisões de
-tecnologia. 
-- Modelagem de dados e análise de consultas SQL. 
-- Documentação técnica e organização do fluxo de desenvolvimento. 
-- Liderança técnica de equipes de desenvolvimento, incluindo distribuição
-e priorização de atividades, acompanhamento de entregas e alinhamento
-com gestores e áreas de negócio.
+**👥 Liderança Técnica e Processos de Desenvolvimento**
+- [X] Orientação técnica e acompanhamento de equipes de desenvolvimento.
+- [X] Distribuição e priorização de atividades conforme demandas e objetivos dos projetos.
+- [X] Acompanhamento de entregas, identificação de impedimentos e apoio à resolução de problemas.
+- [X] Apoio à tomada de decisões técnicas e disseminação de boas práticas de engenharia de software.
+- [X] Estruturação e melhoria de processos de desenvolvimento, análise técnica, testes e documentação.
+- [X] Organização do fluxo de trabalho utilizando práticas ágeis, especialmente Kanban e Scrum.
 
-### Projetos e iniciativas em destaque
+### 🚀 Projetos e iniciativas relevantes
 
-#### 💼 Negócio / Processos
+**💡 1. Transformação de processos, produtos e experiência do usuário**
 
-- [X] **Inteligência artificial** - Apoio na regra de negócio da empresa treinando o modelo 
-com o objetivo de otimizar as tarefas dos colaboradores nos fluxos de desenvolvimento 
-da empresa (Triagem/Entendimento, Desenvolvimento e Sustentação/Suporte).
+- **Inteligência Artificial:** Participação na estruturação e organização do conhecimento de negócio utilizado em iniciativas de inteligência artificial, contribuindo para a aplicação de modelos de IA no apoio às atividades dos colaboradores, contemplando etapas de triagem e entendimento de demandas, desenvolvimento e sustentação de sistemas.
+- **Design System (Nexus DS):** Estruturação de um Design System para padronização da experiência e das interfaces dos produtos web do ecossistema Solus. Participação na definição de padrões visuais, componentes reutilizáveis, diretrizes de interface, acessibilidade e integração entre design e desenvolvimento, utilizando Figma.
+- **Processo de Desenvolvimento:** Estruturação e padronização do fluxo de desenvolvimento de software, contemplando etapas de entendimento da demanda, análise técnica, planejamento de testes e registro de evidências, buscando melhorar a organização, a rastreabilidade e a qualidade das entregas.
+- **Documentação Técnica e Base de Conhecimento:** Organização e estruturação da documentação do ecossistema de sistemas, soluções e processos internos, utilizando Confluence como ferramenta de centralização e disseminação do conhecimento.
 
-- [X] **Design System e UI/UX** - Criação de um Design System (Nexus DS) utilizando o Figma 
-para padronização do ecossistema Solus na experiência dos usuários, produtos, sistemas e 
-dos componentes de interface.
+**💰 2. Arquitetura de Integrações e Soluções Financeiras**
 
-- [X] **Processo de desenvolvimento da Solus** - Estruturação de um fluxo de desenvolvimento da empresa 
-contemplando as fases de Entendimento da demanda, Análise técnica, Plano de testes e Evidências de testes.
+- **PIX Automático e Assinaturas Recorrentes:** Estruturação técnica da arquitetura de integração do ecossistema Solus com instituições financeiras e provedores de pagamento, viabilizando operações de PIX Automático e cobranças recorrentes por cartão de crédito.
+- **Integrações Bancárias e Conciliação Financeira:** Desenho e evolução de arquiteturas de integração com instituições financeiras para emissão e baixa de documentos financeiros, processamento de operações e conciliação bancária. Integrações envolvendo instituições como Itaú, Sicredi, Bradesco, Santander, Caixa Econômica Federal e Banco do Brasil.
 
-- [X] **Documentação técnica** - Criação e organização de documentação do ecossistema Solus e 
-dos processos da empresa na base de conhecimento através do Confluence.
+**🔗 3. Integrações Corporativas e Funcionalidades Digitais**
 
-#### 💰 Técnico - Func. financeiras
+- **Assinatura Eletrônica:** Estruturação da arquitetura de integração com plataformas de assinatura eletrônica de documentos, por meio de APIs, incluindo soluções como D4Sign e DocuSign.
+- **Carteirinha Virtual:** Desenho da arquitetura para disponibilização da carteirinha digital de beneficiários nos diferentes canais do ecossistema, incluindo sistemas internos, portais web e aplicativo próprio.
 
-- [X] **PIX Automático/Assinatura Recorrente** - Estruturação técnica do ecossistema Solus para trabalhar com a integração técnica do PIX Automático e assinaturas recorrentes de pagamento com Cartão de crédito utilizando várias integrações financeiras distintas (Banco Itaú, Sicredi, Bradesco, Santander, Caixa ecônomica, Banco do Brasil, entre outros).
+**🏛️ 4. Soluções Fiscais e Integrações Regulatórias**
 
-- [X] **Integrações financeiras** - Desenho de arquitetura de integração com bancos e instituições financeiras privadas para emissão/baixa de documentos e conciliação bancária (Banco Itaú, Sicredi, Bradesco, Santander, Caixa econômica, Banco do Brasil, entre outros).
+- **Emissão de Notas Fiscais:** Estruturação da arquitetura de integração com provedores municipais de emissão de notas fiscais e adequação ao padrão nacional, considerando as mudanças decorrentes da Reforma Tributária.
+- **Cadbenef/VCOM:** Estruturação técnica das integrações de beneficiários e contratos para comunicação e intercâmbio de informações com a Unimed Brasil.
+- **SIB API:** Estruturação técnica da integração de beneficiários e contratos com a Agência Nacional de Saúde Suplementar (ANS), por meio da API do Sistema de Informações de Beneficiários (SIB), atendendo às necessidades de comunicação e envio de informações regulatórias.
 
-#### 📘 Técnico - Func. gerais
+**🌐 5. Arquitetura de Portais e Soluções Digitais**
 
-- [X] **Assinatura Eletrônica** - Estruturação técnica do ecossistema Solus para trabalhar com a integração técnica com sistemas que realizam a assinatura eletrônica de documentos através de API (D4Sign, Docusign, entre outros).
+Participação no desenho arquitetural e na estruturação de soluções digitais para diferentes jornadas de negócio, ampliando os canais de relacionamento, comercialização, atendimento e autosserviço das operadoras de planos de saúde.
 
-- [X] **Carteirinha virtual** - Desenho da arquitetura para implementação da visualização da carteirinha nos ambientes do sistema, web e aplicativo próprio.
+Principais soluções:
 
-#### 🏛️ Técnico - Func. Legislativas 
+- **Portal do Beneficiário:** Disponibilização de funcionalidades digitais para consulta e relacionamento dos beneficiários com a operadora.
+- **Portal Web Empresa:** Funcionalidades e serviços digitais destinados aos contratos empresariais e seus responsáveis.
+- **Portal CRM de Vendas:** Estruturação da jornada comercial de contratação de planos de saúde, utilizando conceitos de funil de vendas e acompanhamento de oportunidades.
+- **Portal CRM de Cobrança:** Soluções para gestão e acompanhamento de jornadas de cobrança de contratos inadimplentes.
+- **Portal de Vendas Online:** Jornada digital de contratação de planos de saúde e serviços, com funcionalidades de autosserviço.
+- **Portal de Negociação de Reajuste:** Solução para gerenciamento da jornada de negociação de reajustes contratuais de clientes empresariais.
+- **Portal de Renegociação de Dívidas:** Jornada digital de negociação e regularização de débitos de contratos inadimplentes.
 
-- [X] **Nota fiscal** - Estruturação técnica do ecossistema Solus para trabalhar com a integração técnica de notas fiscais através de provedores municipais e no padrão nacional com as alterações da reforma tributária.
+### 🧰 Conhecimentos técnicos e ferramentas
 
-- [X] **Cadbenef/VCOM** - Estruturação técnica do ecossistema Solus para trabalhar com a integração técnica de beneficiários e contratos para comunicação com a Unimed Brasil.
+**Linguagens e tecnologias de desenvolvimento**
+- Java, PHP, Delphi e React.
 
-- [X] **SIB API** - Estruturação técnica do ecossistema Solus para trabalhar com a integração técnica de beneficiários e contratos para envio ao Sistema Informação de Beneficiários (SIB) da ANS.
+**Arquitetura de Software e Integrações**
+- Arquitetura de Soluções e Arquitetura de Software.
+- Microsserviços, APIs, Webhooks e comunicação assíncrona.
+- RabbitMQ.
+- Padrões arquiteturais, MVC, SOLID e Design Patterns.
 
-#### 🌐 Portais e soluções digitais
-Desenho de soluções para diferentes jornadas e áreas do negócio: 
+**Banco de Dados**
+- Oracle.
+- Modelagem de dados e consultas SQL.
+- Procedures, Functions e Triggers.
 
-- [X] **Portal do Beneficiário**: Funcionalidades básicas para os beneficiários da Operadora;
-- [X] **Portal Web Empresa**: Funcionalidades básicas para os contratos empresariais da Operadora;
-- [X] **Portal CRM de Vendas**: Jornada de compra de um plano de Saúde utilizando a metodologia de Funil de Vendas;
-- [X] **Portal CRM de Cobrança**: Jornada de cobrança de contratos inadimplentes da Operadora;
-- [X] **Portal de Vendas Online**: Jornada de auto atendimento de contratação do plano de saúde e serviços pelo beneficiário;
-- [X] **Portal de Negociação de Reajuste**: Jornada de negociação do reajuste contratual de contratos empresariais;
-- [X] **Portal de Renegociação de Dívidas**: Jornada de auto atendimento de negociação de dívidas dos contratos inadimplentes;
+**Engenharia de Software e Ferramentas**
+- Git e GitHub.
+- CI/CD e pipelines de deploy.
+- Confluence e Figma.
+- Documentação técnica e arquitetural.
 
-## 🧰 Competências técnicas
+**Gestão e Metodologias Ágeis**
+- Scrum (sistema próprio).
+- Kanban (BusinessMap).
+- Gestão de demandas, priorização de atividades e acompanhamento de entregas.
 
-**Linguagens e desenvolvimento:** Java, PHP, Delphi e React.<br>
-**Banco de dados:** Oracle, modelagem de dados, consultas, procedures, triggers e functions.<br>
-**Arquitetura e integração:** Microsserviços, APIs, Webhooks, comunicação assíncrona e RabbitMQ.<br>
-**Engenharia de software:** MVC, SOLID e Design Patterns.<br>
-**Ferramentas e processos:** Git, GitHub, CI/CD, pipelines de deploy e Confluence.<br>
-**Conhecimento de negócio:** Saúde Suplementar, processos operacionais de operadoras, faturamento, cadastro, comercial e integrações regulatórias.<br>
-**Metodologias e gestão Ágil de projetos:** Kanban (BusinessMap) e Scrum (sistema próprio da empresa). <br>
+**Conhecimento de Negócio**
+- Saúde Suplementar e sistemas de gestão de operadoras de planos de saúde.
+- Processos comerciais, financeiros, faturamento e contabilidade.
+- Gestão de beneficiários e contratos.
+- Integrações bancárias e meios de pagamento.
+- Processos fiscais e obrigações regulatórias da ANS.
+- Soluções digitais, portais corporativos e jornadas de autosserviço.
 
 ## 🎓 Formação acadêmica
 
